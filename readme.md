@@ -30,22 +30,14 @@ Se identificaron los siguientes riesgos con sus respectivas mitigaciones:
 •	Contraseñas débiles o en texto plano: almacenar contraseñas sin cifrar representa un riesgo si la BD es comprometida. En producción se recomienda usar password_hash() con bcrypt para almacenar y password_verify() para validar.
 
 
-Diccionario de Datos
-Tabla: menu
-Columna	Tipo de dato	Límite de car.	¿Es nulo?	Descripción
-id	INT AUTO_INCREMENT	—	NO	Identificador único del plato
-nombre	VARCHAR	100	NO	Nombre del plato o bebida
-categoria	VARCHAR	50	NO	Categoría: Desayuno, Plato fuerte, Bebida, Postre
-precio	DECIMAL(6,2)	—	NO	Precio en dólares estadounidenses
-disponible	TINYINT(1)	—	NO	1 = disponible, 0 = no disponible
-descripcion	TEXT	—	SÍ	Descripción opcional del plato; acepta NULL
+<img width="743" height="636" alt="image" src="https://github.com/user-attachments/assets/7f1279f3-a900-4993-a99c-8ddee7f9a55c" />
 
-Tabla: pedidos
-Columna	Tipo de dato	Límite de car.	¿Es nulo?	Descripción
-id	INT AUTO_INCREMENT	—	NO	Identificador único del pedido
-id_menu	INT	—	NO	Llave foránea hacia menu.id
-nombre_cliente	VARCHAR	100	NO	Nombre completo del cliente
-cantidad	INT	—	NO	Número de unidades pedidas
+<img width="774" height="412" alt="image" src="https://github.com/user-attachments/assets/d87fdc78-3e36-4a39-a5a7-50c9b1ba8770" />
+Francisco Javier Hernandez Aguirre
+Brandom Gamaliel Sanchez Guevara
+
+
+
 tipo_pedido	VARCHAR	20	NO	Modalidad: Local, Para llevar, Delivery
 notas	VARCHAR	255	SÍ	Observaciones opcionales; acepta NULL
 fecha	DATETIME	—	NO	Fecha y hora del registro del pedido
